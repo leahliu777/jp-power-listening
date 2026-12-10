@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-10",
+ "as_of": "2026-12-11",
  "trends": [
   {
    "date": "2026-09-26",
@@ -1022,6 +1022,20 @@
     "ポータブル電源": 1012,
     "ポータブルバッテリー": 92
    }
+  },
+  {
+   "date": "2026-12-10",
+   "brands": {
+    "Jackery": 19,
+    "EcoFlow": 10,
+    "Anker": 657,
+    "Anker Solix": 1,
+    "Bluetti": 2
+   },
+   "categories": {
+    "ポータブル電源": 1040,
+    "ポータブルバッテリー": 86
+   }
   }
  ],
  "news": [
@@ -1033,6 +1047,78 @@
    "source": "家電 Watch",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HTE9tYlZFRUZVOC13QTg0cXBuS3JLSlZ3Smd4X1VvdXAzSmwzWUxvZHBGcUNPZ2MtUEFURjVqdER3NUY0dHhxempDR0U0cnc3cHU0bjN2aUZYYmtKOVBhZHlCWkJNSU0?oc=5",
    "trend_impact": "Bluetti（部分数据）"
+  },
+  {
+   "date": "2026-12-10",
+   "brand": "EcoFlow",
+   "title": "45%引き&10%pt！走行充電器「EcoFlow Alternator Charger 600」Amazonタイムセール - Jetstream",
+   "summary": "",
+   "source": "Jetstream",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOTN6eThrZmh4Q3dDUUJYeUxrNG5XNUtSTndjbV90ektDSEk5YTBwb0MtQ1doYnNnMmFQYnJZNlRITHhXN2l5MFlaT1pSR0pXN29CSlhfMUpjRXI0YzUwc09UX1pDRjU4OW00dUlZcV94V1V6N18yeVlEUW9heVdPU1owQlZoVUM3WVJldW04bjQwNXl0?oc=5",
+   "trend_impact": "EcoFlow ↓ -33.3%"
+  },
+  {
+   "date": "2026-12-10",
+   "brand": "BLUETTI",
+   "title": "BLUETTI、容量3,072Whにアップしたポータブル電源「Apex 300 V2」 - エルミタージュ秋葉原",
+   "summary": "",
+   "source": "エルミタージュ秋葉原",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWMnFXS3B5VlBRcDVvV056MTQ0Y2JZRXU5R2dFdkxsYjhwT1BNNGVYWDZYNTNNTUMwX0dPN1BkbjVMejFCRTM5dUtQWl82Rk9Ra0tSd0FWa3dSYmdkTU9Rbg?oc=5",
+   "trend_impact": "Bluetti ↑ +100.0%"
+  },
+  {
+   "date": "2026-12-10",
+   "brand": "BLUETTI",
+   "title": "BLUETTI、卒FITの自家消費も見据えた大容量ポータブル電源（家電 Watch） - Yahoo!ニュース",
+   "summary": "",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11X1ZDanRZcDV5NVFEUUJDa2poSU9td2tsRzJOQWVJVUdmaUNmdkVoVVBnbHF5Rk52ZGxZM3R3YTFFWjl2MHFSdVJ1NWpSc1JORHpmWDBVaHpMVV82eUV4U2ZPZTA2RHhYTUt4bVR0bzZzSVlwZlBPZ3ZLZWJTaGs?oc=5",
+   "trend_impact": "Bluetti ↑ +100.0%"
+  },
+  {
+   "date": "2026-12-10",
+   "brand": "BLUETTI",
+   "title": "BLUETTI、Apexシリーズの進化モデル「Apex 300 V2」が登場！ - PR TIMES",
+   "summary": "",
+   "source": "PR TIMES",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FTDR2Y2JNUHRuaDlaWkRjckdQMnB6Q3V5eWJyYXNqOGZ1ZGNPM3M4RlR6UGF5XzFWbC1FUVNWay12QTZPNUJwQS1VcjJ6RDBEMksyYlNuYUU4SFNKdy1KTTA5QjlScUFkRkE?oc=5",
+   "trend_impact": "Bluetti ↑ +100.0%"
+  },
+  {
+   "date": "2026-12-10",
+   "brand": "BLUETTI",
+   "title": "最大2900Wのソーラー入力に対応！ 容量アップと軽量化を両立したポータブル電源「Apex 300 V2」 - BCN Retail",
+   "summary": "",
+   "source": "BCN Retail",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XNmtMSF9fcHUwU3pkTy1CdEZUZUVsNmxyRWFhS0prc29fTGF0MWZyZGlZa0xQdy14ZXNwZ3RVMDZVY3lhdDVTTHJUT19jNUE3cTNBRUNkUVlUNFJfQXBEc2xiVGNHaWlSY3c?oc=5",
+   "trend_impact": "Bluetti ↑ +100.0%"
+  },
+  {
+   "date": "2026-12-10",
+   "brand": "BLUETTI",
+   "title": "BLUETTI、卒FITの自家消費も見据えた大容量ポータブル電源 (家電 Watch) - Yahoo!ニュース",
+   "summary": "",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRWVMMGZIY1BLVFRTQ0tEbTJra0ptVi1sZWl3VWJDQ1ZlNXZpZHk4TnJqd2d1Nkt2TG15Z2xveTAtZ2RycEQ1TkNHWGdQQ2d4MWh0RE8wR1J6dDEzWWFhQUNUSmk2dWxSWVl0bE9WRVJkblNtaDRjalh3MlpoUkhmUGxuVnFkMXNacU5TRTdB?oc=5",
+   "trend_impact": "Bluetti ↑ +100.0%"
+  },
+  {
+   "date": "2026-12-10",
+   "brand": "BLUETTI",
+   "title": "最大2900Wのソーラー入力に対応！ 容量アップと軽量化を両立したポータブル電源「Apex 300 V2」 (BCN) - Yahoo!ニュース",
+   "summary": "",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSFh0cENWRDU1WDd3eGZRc3oxX1JObkgwRXY2dTEzU1kzbVNQQTl1Y0c5MlItZUxDeGZ4VEZLZGpZM0VpOW5oc2UwbjM2c0VpOENVSERzWjR6dDJkcUYySmxQaHdzVDgzQzdJN1pRVXRYTVRZQWc2R3k3VDI0RWdXaXRsUXNoQzJPRnpOUXlR?oc=5",
+   "trend_impact": "Bluetti ↑ +100.0%"
+  },
+  {
+   "date": "2026-12-10",
+   "brand": "ポータブル電源",
+   "title": "BLUETTI、Apexシリーズの進化モデル「Apex 300 V2」が登場！ - ニコニコニュース",
+   "summary": "",
+   "source": "ニコニコニュース",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEbXRsOG9qem5lQXkxXzMxc2lwNGlDSFBZejhxVm5WSjBHczh4SDhwRW43MEJQYkZsQjluN0FTOWg2NnMxbDFPOUZrVzhuZmdWalNBMjYxRU5KRllXSWhXRTJtalBIZmJU?oc=5",
+   "trend_impact": "ポータブル電源 ↑ +7.4%"
   },
   {
    "date": "2026-12-09",
@@ -5452,81 +5538,35 @@
    "source": "au Webポータル",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QX25XQktmVm01c3VPSlZEc29tSlJIOWRILTVCTWs2SkdvY2cyX0tDRS1GRUhZZHlEcmFEa3RKTExmWXd6SFU2Q09mR0VQQWRnN3ZpMGpaTUlZWFhiaERFVHU0RzVJbzY4NEV1aGlB?oc=5",
    "trend_impact": "EcoFlow ↑ +7.7%"
-  },
-  {
-   "date": "2026-10-22",
-   "brand": "ポータブル電源",
-   "title": "EcoFlowの新型ポータブル電源は大容量／大出力でもコンパクト、冷蔵庫を長く動かす新機能も｜Infoseekニュース - Infoseek",
-   "summary": "",
-   "source": "Infoseek",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QYnY1Wm1tSlRjQlc3eUNmR3ZGRmR2UHlXVlplTkJjclh0M3dPX0QxcFMzQlBKRVB0THJjWGdGdUxDcjJvRGRhNGZaR2VwZzM4eFNWM1E0LWdRNjhPS0N1Qg?oc=5",
-   "trend_impact": "ポータブル電源 ↓ -8.0%"
-  },
-  {
-   "date": "2026-10-22",
-   "brand": "Jackery",
-   "title": "40%引き！楽天市場「Jackery SolarSaga 100 Prime」【2026年10月24日（土）20時】 - Jetstream",
-   "summary": "",
-   "source": "Jetstream",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQk1FRXZDV2QxTElQcXlqdmo5bGhXOXdFVVh1YWhCQW5Qd3VkOFhmbjBqODdXa0lXUjNydnc0Mk9WdWl5NzJwVmxVQUE4NW4yYW5rMUVFeG5SaUJuWUIwUHNkY0p2d1ZkbTA0MkllWjI0cnVmNVdreERoMndzX0VmdGJYNjhVVHZhek84cDRvV0Q3SkVKT19jZDU4Yw?oc=5",
-   "trend_impact": "Jackery ↑ +36.8%"
-  },
-  {
-   "date": "2026-10-22",
-   "brand": "EcoFlow",
-   "title": "EcoFlow、3000Wh超の大容量ポタ電DELTA 4。冷蔵庫71時間稼働（家電 Watch） - Yahoo!ニュース",
-   "summary": "",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zakVMU1AwQVRaXzBLRU50MXo5Qk9EUC1mRFJEMGNFU3JHakN3YkVkRHgxbFJIS0ZHZHFqY3ZHbWJ6Z2dvMjNNYXBTeHoya00xSU14dWtjMU5HQUQxbGEwV1EyU2tRdXlxOFVINzB2dDZ5WVpTdEdPd1E4ekpLdU0?oc=5",
-   "trend_impact": "EcoFlow ↑ +60.0%"
-  },
-  {
-   "date": "2026-10-22",
-   "brand": "EcoFlow",
-   "title": "EcoFlowの新型ポータブル電源は大容量／大出力でもコンパクト、冷蔵庫を長く動かす新機能も - ｄメニューニュース",
-   "summary": "",
-   "source": "ｄメニューニュース",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9VVy1fcG51blg4SnZUZlFSNDNVbU9JR0F3dC1GQlhMYXBiRGFrMk82WEhsUnlUNHZvN0lXd2dxN20yNTdvb2tpYkJPV0pHUnhLN0YzcjlFYVFHcXZLQW1ram13aWRZTE8yZjZmaWkxMk10LUXSAXhBVV95cUxNbHVRak40Z1FFMnU4QzN2RVFreVRnNUNiMXNPSkljbXdEeTJEZVhLUEdQYWt5elZHU3I4NjBoelQ5cG5BU3VWdzd5SG5Nazh4d0RpbHY1WGhaaWRWVkdWemE2WTZkanZROHRzR29zVjRyajdaUmhjaDY?oc=5",
-   "trend_impact": "EcoFlow ↑ +60.0%"
-  },
-  {
-   "date": "2026-10-22",
-   "brand": "EcoFlow",
-   "title": "EcoFlowが3,000Wh超のポータブル電源2機種を同時発売 家庭の停電対策から業務用途まで対応 - 千葉テレビ放送",
-   "summary": "",
-   "source": "千葉テレビ放送",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Kb2tTLVY4eC0wdjFHZUR1V2xETHk1b0VpX1JWNG90aDRDTjE1b0tVY1BUWGVlSXhGMlkydzdWZGc5SFV3dFoxUHBPM29jZDd4UkhZSXdEZmZGeEE4Y3Y0?oc=5",
-   "trend_impact": "EcoFlow ↑ +60.0%"
-  },
-  {
-   "date": "2026-10-22",
-   "brand": "EcoFlow",
-   "title": "EcoFlow、3,000Wh超の大容量とコンパクト設計を両立したポータブル電源「DELTA 3000 Gen4」「DELTA 3800 Gen4」を同時発売！ - AERA DIGITAL",
-   "summary": "",
-   "source": "AERA DIGITAL",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE42b2J6WE9wSjZQTDlvVW1zdE5oWWluS2IwSHlpMFZ4QzVsdHZKTjkwVlQ5UlFiMUVZQkJKMVBDcFBseUg0TnlRNGw5UE9jaURG?oc=5",
-   "trend_impact": "EcoFlow ↑ +60.0%"
-  },
-  {
-   "date": "2026-10-22",
-   "brand": "EcoFlow",
-   "title": "EcoFlowが3,000Wh超のポータブル電源2機種を同時発売 家庭の停電対策から業務用途まで対応 (2026年10月22日掲載) - ライブドアニュース",
-   "summary": "",
-   "source": "ライブドアニュース",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1kZG1hbjAtT2dSbDFZRHQ1cmVWU1A3c2FFZGlXSktpcTVaSllCWlhxSkhUWGVVUy1KVTV0SWNNUkFhaHZYUE1CUHpvQnBrSkFKVzMtUzNfckcwTFhGNlE?oc=5",
-   "trend_impact": "EcoFlow ↑ +60.0%"
-  },
-  {
-   "date": "2026-10-22",
-   "brand": "EcoFlow",
-   "title": "EcoFlow、「DELTA 3 Max Plus」「DELTA 3800 Gen4」の2製品がグッドデザイン賞2026を受賞 (2026年10月22日掲載) - ライブドアニュース",
-   "summary": "",
-   "source": "ライブドアニュース",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5QWm5hR1ZuaTQyRTVoNTZDZlA4R3NJZHpNNzJUc3UzSEE4d0dod2c2bmZYeVliUkZXNkx1TkM4b0pPQlhVMG1EM3IzTHRNdG1UNWVVVFpFZlRLeVg4X3VPZ1hB?oc=5",
-   "trend_impact": "EcoFlow ↑ +60.0%"
   }
  ],
  "social": [
+  {
+   "platform": "youtube",
+   "video_id": "WiL84DDW_oo",
+   "title": "誰も知らない、ポタ電蓄電池システムの開発までの話：補助金付き蓄電池は損、工事不要の電源システム　＃ポータブル電源　＃売電終了　＃蓄電池　＃プラグインソーラー",
+   "channel": "株式会社関谷",
+   "published": "2026-12-10T12:17:52Z",
+   "url": "https://www.youtube.com/watch?v=WiL84DDW_oo",
+   "keyword": "ポータブル電源",
+   "hashtags": [],
+   "content_type": "评测",
+   "official": false,
+   "channel_label": ""
+  },
+  {
+   "platform": "youtube",
+   "video_id": "kP4JU6_KhHk",
+   "title": "修理№ 2096【充電残量が94％になると電源が落ちてしまいます】ALLPOWER s2000 ポータブル電源 視聴者様からの修理依頼",
+   "channel": "高橋ファイル",
+   "published": "2026-12-10T09:30:16Z",
+   "url": "https://www.youtube.com/watch?v=kP4JU6_KhHk",
+   "keyword": "ポータブル電源",
+   "hashtags": [],
+   "content_type": "其他",
+   "official": false,
+   "channel_label": ""
+  },
   {
    "platform": "youtube",
    "video_id": "OtejiWNGZLk",
@@ -8663,32 +8703,6 @@
    "content_type": "评测",
    "official": true,
    "channel_label": "Anker Japan"
-  },
-  {
-   "platform": "youtube",
-   "video_id": "NRFWBm7W18o",
-   "title": "Anker AeroClip 2 | 究極のストレスフリーイヤホンへ。",
-   "channel": "Anker Japan (アンカー・ジャパン公式)",
-   "published": "2026-11-12T06:30:15Z",
-   "url": "https://www.youtube.com/watch?v=NRFWBm7W18o",
-   "keyword": "Anker",
-   "hashtags": [],
-   "content_type": "官方内容",
-   "official": true,
-   "channel_label": "Anker Japan"
-  },
-  {
-   "platform": "youtube",
-   "video_id": "bQ46r4u3VPI",
-   "title": "１９万蓄電池思わずBOXプレゼント「補助金で大損」ゼロ円電力と超軽量ソーラー使う方法と不思議な水も、３５万プラグイン工事不要の電源システム　＃ポータブル電源　＃売電終了　＃蓄電池　＃プラグインソーラー",
-   "channel": "株式会社関谷",
-   "published": "2026-11-11T22:20:32Z",
-   "url": "https://www.youtube.com/watch?v=bQ46r4u3VPI",
-   "keyword": "ポータブル電源",
-   "hashtags": [],
-   "content_type": "评测",
-   "official": false,
-   "channel_label": ""
   }
  ],
  "events": [
@@ -8698,6 +8712,62 @@
    "title": "BLUETTI、卒FITの自家消費も見据えた大容量ポータブル電源 - 家電 Watch",
    "brand": "BLUETTI",
    "direction": "—"
+  },
+  {
+   "date": "2026-12-10",
+   "type": "新闻",
+   "title": "45%引き&10%pt！走行充電器「EcoFlow Alternator Charger 600」Amazonタイムセール - Jetstream",
+   "brand": "EcoFlow",
+   "direction": "—"
+  },
+  {
+   "date": "2026-12-10",
+   "type": "新闻",
+   "title": "BLUETTI、容量3,072Whにアップしたポータブル電源「Apex 300 V2」 - エルミタージュ秋葉原",
+   "brand": "BLUETTI",
+   "direction": "↑"
+  },
+  {
+   "date": "2026-12-10",
+   "type": "新闻",
+   "title": "BLUETTI、卒FITの自家消費も見据えた大容量ポータブル電源（家電 Watch） - Yahoo!ニュース",
+   "brand": "BLUETTI",
+   "direction": "↑"
+  },
+  {
+   "date": "2026-12-10",
+   "type": "新闻",
+   "title": "BLUETTI、Apexシリーズの進化モデル「Apex 300 V2」が登場！ - PR TIMES",
+   "brand": "BLUETTI",
+   "direction": "↑"
+  },
+  {
+   "date": "2026-12-10",
+   "type": "新闻",
+   "title": "最大2900Wのソーラー入力に対応！ 容量アップと軽量化を両立したポータブル電源「Apex 300 V2」 - BCN Retail",
+   "brand": "BLUETTI",
+   "direction": "↑"
+  },
+  {
+   "date": "2026-12-10",
+   "type": "新闻",
+   "title": "BLUETTI、卒FITの自家消費も見据えた大容量ポータブル電源 (家電 Watch) - Yahoo!ニュース",
+   "brand": "BLUETTI",
+   "direction": "↑"
+  },
+  {
+   "date": "2026-12-10",
+   "type": "新闻",
+   "title": "最大2900Wのソーラー入力に対応！ 容量アップと軽量化を両立したポータブル電源「Apex 300 V2」 (BCN) - Yahoo!ニュース",
+   "brand": "BLUETTI",
+   "direction": "↑"
+  },
+  {
+   "date": "2026-12-10",
+   "type": "新闻",
+   "title": "BLUETTI、Apexシリーズの進化モデル「Apex 300 V2」が登場！ - ニコニコニュース",
+   "brand": "ポータブル電源",
+   "direction": "↑"
   },
   {
    "date": "2026-12-09",
@@ -12135,62 +12205,6 @@
    "title": "EcoFlowの新型ポータブル電源は大容量／大出力でもコンパクト、冷蔵庫を長く動かす新機能も - au Webポータル",
    "brand": "EcoFlow",
    "direction": "↑"
-  },
-  {
-   "date": "2026-10-22",
-   "type": "新闻",
-   "title": "EcoFlowの新型ポータブル電源は大容量／大出力でもコンパクト、冷蔵庫を長く動かす新機能も｜Infoseekニュース - Infoseek",
-   "brand": "ポータブル電源",
-   "direction": "—"
-  },
-  {
-   "date": "2026-10-22",
-   "type": "新闻",
-   "title": "40%引き！楽天市場「Jackery SolarSaga 100 Prime」【2026年10月24日（土）20時】 - Jetstream",
-   "brand": "Jackery",
-   "direction": "↑"
-  },
-  {
-   "date": "2026-10-22",
-   "type": "新闻",
-   "title": "EcoFlow、3000Wh超の大容量ポタ電DELTA 4。冷蔵庫71時間稼働（家電 Watch） - Yahoo!ニュース",
-   "brand": "EcoFlow",
-   "direction": "↑"
-  },
-  {
-   "date": "2026-10-22",
-   "type": "新闻",
-   "title": "EcoFlowの新型ポータブル電源は大容量／大出力でもコンパクト、冷蔵庫を長く動かす新機能も - ｄメニューニュース",
-   "brand": "EcoFlow",
-   "direction": "↑"
-  },
-  {
-   "date": "2026-10-22",
-   "type": "新闻",
-   "title": "EcoFlowが3,000Wh超のポータブル電源2機種を同時発売 家庭の停電対策から業務用途まで対応 - 千葉テレビ放送",
-   "brand": "EcoFlow",
-   "direction": "↑"
-  },
-  {
-   "date": "2026-10-22",
-   "type": "新闻",
-   "title": "EcoFlow、3,000Wh超の大容量とコンパクト設計を両立したポータブル電源「DELTA 3000 Gen4」「DELTA 3800 Gen4」を同時発売！ - AERA DIGITAL",
-   "brand": "EcoFlow",
-   "direction": "↑"
-  },
-  {
-   "date": "2026-10-22",
-   "type": "新闻",
-   "title": "EcoFlowが3,000Wh超のポータブル電源2機種を同時発売 家庭の停電対策から業務用途まで対応 (2026年10月22日掲載) - ライブドアニュース",
-   "brand": "EcoFlow",
-   "direction": "↑"
-  },
-  {
-   "date": "2026-10-22",
-   "type": "新闻",
-   "title": "EcoFlow、「DELTA 3 Max Plus」「DELTA 3800 Gen4」の2製品がグッドデザイン賞2026を受賞 (2026年10月22日掲載) - ライブドアニュース",
-   "brand": "EcoFlow",
-   "direction": "↑"
   }
  ],
  "holidays": [
@@ -12478,7 +12492,7 @@
    "brand": "Anker",
    "maker": "ANKER",
    "product": "Solix C2000 Gen 2 Portable Power Station",
-   "price": "149,800",
+   "price": "159,211",
    "trend": ""
   },
   {
@@ -12486,7 +12500,7 @@
    "brand": "其他",
    "maker": "DJI",
    "product": "DJI Power 1000 Mini Plus",
-   "price": "49,500",
+   "price": "49,450",
    "trend": ""
   },
   {
@@ -12534,7 +12548,7 @@
    "brand": "Jackery",
    "maker": "Jackery Japan",
    "product": "Jackery ポータブル電源 1000 New",
-   "price": "86,212",
+   "price": "119,800",
    "trend": ""
   },
   {
@@ -12574,7 +12588,7 @@
    "brand": "EcoFlow",
    "maker": "EcoFlow Technology",
    "product": "EcoFlow RIVER 2 Pro",
-   "price": "42,546",
+   "price": "42,520",
    "trend": ""
   },
   {
@@ -12611,171 +12625,6 @@
   }
  ],
  "kakaku_history": [
-  {
-   "date": "2026-11-09",
-   "items": [
-    {
-     "rank": 1,
-     "brand": "Anker",
-     "maker": "ANKER",
-     "product": "Solix C1000 Gen 2 Portable Power Station",
-     "price": "71,800",
-     "trend": ""
-    },
-    {
-     "rank": 2,
-     "brand": "Jackery",
-     "maker": "Jackery Japan",
-     "product": "Jackery ポータブル電源 2000 New",
-     "price": "119,586",
-     "trend": ""
-    },
-    {
-     "rank": 3,
-     "brand": "Jackery",
-     "maker": "Jackery Japan",
-     "product": "Jackery ポータブル電源 1000 New",
-     "price": "69,484",
-     "trend": ""
-    },
-    {
-     "rank": 4,
-     "brand": "Anker",
-     "maker": "ANKER",
-     "product": "Solix C800 Plus Portable Power Station",
-     "price": "55,000",
-     "trend": ""
-    },
-    {
-     "rank": 5,
-     "brand": "Anker",
-     "maker": "ANKER",
-     "product": "Solix S2000 Portable Power Station AS220511 [ダークグレー]",
-     "price": "199,900",
-     "trend": ""
-    },
-    {
-     "rank": 6,
-     "brand": "Jackery",
-     "maker": "Jackery Japan",
-     "product": "Jackery ポータブル電源 1500 New",
-     "price": "97,370",
-     "trend": ""
-    },
-    {
-     "rank": 7,
-     "brand": "其他",
-     "maker": "DJI",
-     "product": "DJI Power 1000 Mini",
-     "price": "43,600",
-     "trend": ""
-    },
-    {
-     "rank": 8,
-     "brand": "EcoFlow",
-     "maker": "EcoFlow Technology",
-     "product": "EcoFlow DELTA 3 Plus",
-     "price": "74,800",
-     "trend": ""
-    },
-    {
-     "rank": 9,
-     "brand": "Jackery",
-     "maker": "Jackery Japan",
-     "product": "Jackery ポータブル電源 3000 New JE-3000B",
-     "price": "175,352",
-     "trend": ""
-    },
-    {
-     "rank": 10,
-     "brand": "EcoFlow",
-     "maker": "EcoFlow Technology",
-     "product": "EcoFlow DELTA 3 Max",
-     "price": "96,734",
-     "trend": ""
-    },
-    {
-     "rank": 11,
-     "brand": "Anker",
-     "maker": "ANKER",
-     "product": "Solix C300 Portable Power Station",
-     "price": "34,626",
-     "trend": ""
-    },
-    {
-     "rank": 12,
-     "brand": "其他",
-     "maker": "DJI",
-     "product": "DJI Power 1000 Mini Plus",
-     "price": "49,800",
-     "trend": ""
-    },
-    {
-     "rank": 13,
-     "brand": "BLUETTI",
-     "maker": "BLUETTI",
-     "product": "AORA 30 V2",
-     "price": "25,870",
-     "trend": ""
-    },
-    {
-     "rank": 14,
-     "brand": "EcoFlow",
-     "maker": "EcoFlow Technology",
-     "product": "EcoFlow RIVER 2 Pro",
-     "price": "39,800",
-     "trend": ""
-    },
-    {
-     "rank": 14,
-     "brand": "Jackery",
-     "maker": "Jackery Japan",
-     "product": "Jackery Solar Generator 1000 New+SolarSaga 100",
-     "price": "89,668",
-     "trend": ""
-    },
-    {
-     "rank": 14,
-     "brand": "Anker",
-     "maker": "ANKER",
-     "product": "Solix C1000 Portable Power Station",
-     "price": "63,470",
-     "trend": ""
-    },
-    {
-     "rank": 17,
-     "brand": "EcoFlow",
-     "maker": "EcoFlow Technology",
-     "product": "EcoFlow DELTA 3 2000 Air",
-     "price": "74,800",
-     "trend": ""
-    },
-    {
-     "rank": 18,
-     "brand": "BLUETTI",
-     "maker": "BLUETTI",
-     "product": "AC70 [グレー]",
-     "price": "39,600",
-     "trend": ""
-    },
-    {
-     "rank": 18,
-     "brand": "Anker",
-     "maker": "ANKER",
-     "product": "Solix C2000 Gen 2 Portable Power Station",
-     "price": "129,900",
-     "trend": ""
-    },
-    {
-     "rank": 20,
-     "brand": "Anker",
-     "maker": "ANKER",
-     "product": "Solix C800 Portable Power Station A17535Z1 [ダークグレー]",
-     "price": "49,400",
-     "trend": ""
-    }
-   ]
-  },
   {
    "date": "2026-11-10",
    "items": [
@@ -17560,16 +17409,174 @@
      "trend": ""
     }
    ]
+  },
+  {
+   "date": "2026-12-11",
+   "items": [
+    {
+     "rank": 1,
+     "brand": "其他",
+     "maker": "DJI",
+     "product": "DJI Power 1000 Mini",
+     "price": "44,210",
+     "trend": ""
+    },
+    {
+     "rank": 2,
+     "brand": "Anker",
+     "maker": "ANKER",
+     "product": "Solix C1000 Gen 2 Portable Power Station",
+     "price": "72,800",
+     "trend": ""
+    },
+    {
+     "rank": 3,
+     "brand": "Jackery",
+     "maker": "Jackery Japan",
+     "product": "Jackery ポータブル電源 2000 New",
+     "price": "135,131",
+     "trend": ""
+    },
+    {
+     "rank": 4,
+     "brand": "Anker",
+     "maker": "ANKER",
+     "product": "Solix C2000 Gen 2 Portable Power Station",
+     "price": "159,211",
+     "trend": ""
+    },
+    {
+     "rank": 5,
+     "brand": "其他",
+     "maker": "DJI",
+     "product": "DJI Power 1000 Mini Plus",
+     "price": "49,450",
+     "trend": ""
+    },
+    {
+     "rank": 6,
+     "brand": "EcoFlow",
+     "maker": "EcoFlow Technology",
+     "product": "EcoFlow DELTA 3 2000 Air",
+     "price": "74,800",
+     "trend": ""
+    },
+    {
+     "rank": 7,
+     "brand": "EcoFlow",
+     "maker": "EcoFlow Technology",
+     "product": "EcoFlow DELTA 3 Plus",
+     "price": "74,800",
+     "trend": ""
+    },
+    {
+     "rank": 8,
+     "brand": "EcoFlow",
+     "maker": "EcoFlow Technology",
+     "product": "EcoFlow DELTA Pro 3",
+     "price": "258,000",
+     "trend": ""
+    },
+    {
+     "rank": 9,
+     "brand": "BLUETTI",
+     "maker": "BLUETTI",
+     "product": "AORA 30 V2",
+     "price": "25,870",
+     "trend": ""
+    },
+    {
+     "rank": 10,
+     "brand": "BLUETTI",
+     "maker": "BLUETTI",
+     "product": "AC70 [グレー]",
+     "price": "39,600",
+     "trend": ""
+    },
+    {
+     "rank": 11,
+     "brand": "Jackery",
+     "maker": "Jackery Japan",
+     "product": "Jackery ポータブル電源 1000 New",
+     "price": "119,800",
+     "trend": ""
+    },
+    {
+     "rank": 11,
+     "brand": "Anker",
+     "maker": "ANKER",
+     "product": "Solix C300 Portable Power Station",
+     "price": "34,626",
+     "trend": ""
+    },
+    {
+     "rank": 13,
+     "brand": "EcoFlow",
+     "maker": "EcoFlow Technology",
+     "product": "EcoFlow DELTA 3 Max",
+     "price": "96,734",
+     "trend": ""
+    },
+    {
+     "rank": 14,
+     "brand": "其他",
+     "maker": "DJI",
+     "product": "DJI Power 1000 V2 DYM1000V2L",
+     "price": "59,999",
+     "trend": ""
+    },
+    {
+     "rank": 15,
+     "brand": "Anker",
+     "maker": "ANKER",
+     "product": "Solix C1000 Portable Power Station",
+     "price": "63,470",
+     "trend": ""
+    },
+    {
+     "rank": 16,
+     "brand": "EcoFlow",
+     "maker": "EcoFlow Technology",
+     "product": "EcoFlow RIVER 2 Pro",
+     "price": "42,520",
+     "trend": ""
+    },
+    {
+     "rank": 16,
+     "brand": "Jackery",
+     "maker": "Jackery Japan",
+     "product": "Jackery ポータブル電源 3000 New JE-3000B",
+     "price": "173,256",
+     "trend": ""
+    },
+    {
+     "rank": 18,
+     "brand": "EcoFlow",
+     "maker": "EcoFlow Technology",
+     "product": "EcoFlow DELTA 3+160W片面ソーラーパネルGen2",
+     "price": "73,039",
+     "trend": ""
+    },
+    {
+     "rank": 19,
+     "brand": "Jackery",
+     "maker": "Jackery Japan",
+     "product": "Jackery ポータブル電源 600 New JE-600A",
+     "price": "52,800",
+     "trend": ""
+    },
+    {
+     "rank": 20,
+     "brand": "Anker",
+     "maker": "ANKER",
+     "product": "Solix C300 DC Portable Power Station",
+     "price": "19,800",
+     "trend": ""
+    }
+   ]
   }
  ],
  "weather": [
-  {
-   "category": "台风・灾害",
-   "title": "石川県で最大震度1の地震 石川県・七尾市、志賀町、穴水町（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBkelJ1NTJVeU9HVlRjN0hYSzg2Wi1IRFQ2a2w1dEQ2Nkg0N1N6Mm5naWViOG",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkelJ1NTJVeU9HVlRjN0hYSzg2Wi1IRFQ2a2w1dEQ2Nkg0N1N6Mm5naWViOGVPZUdOMmF6eTZLcUtvSlFoMDJIWExIazBidDk1bGVyNEVVTmhwcnZQbV8wN2g5VVVUX2RBdEFza1FGQ0pMOWFVcWhZT1ZONzlhT3M?oc=5",
-   "date": "Wed, 09 Dec 2026"
-  },
   {
    "category": "台风・灾害",
    "title": "2026年台風25号（ドゥージェン）、関東の記録的大雨を予測モデルと現地リポートはどう捉えたか - 株式会社ウェザーニューズ",
@@ -17579,30 +17586,16 @@
   },
   {
    "category": "台风・灾害",
-   "title": "地震情報 - 気象庁",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPWkpMSW5DekxRTmwtQlVIRVVoNFVVbkw5U0FDUmlNZkZqMzJuRzR2RUJVVE",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWkpMSW5DekxRTmwtQlVIRVVoNFVVbkw5U0FDUmlNZkZqMzJuRzR2RUJVVEJxY2NwdHdIamg1eFo5Z3RRZ3Q3VG41d2UyQnhlYUhIazVHLUlZaTFIcG5ZRVhOUE1Gcm1zTnR6THhsc1dRNkFLZHBzbjRjWnpLaDZ4dWVXR3VOaXJFRkYzSC0zVzM?oc=5",
+   "title": "13日（日）〜14日（月）は「警報級の大雨」となる可能性…長崎・熊本・鹿児島の各気象台が早期注意情報「中」を発表 - Yahoo!ニュース",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBfc2U3UkRsTTdPNktaREdkajB1NXJVbnZTZXFLM3g4dUF4SnRycThJcTZMQk",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfc2U3UkRsTTdPNktaREdkajB1NXJVbnZTZXFLM3g4dUF4SnRycThJcTZMQkE5cGxtcmFFUXd6Z3hWbjd4Nnd4ZS0xOVJTUU1LbTdPdGlUeDFXMjJObklxSXkycEhVZ3E4R2VTTWRGU3RHQm0xMzBlLTljZlpSams?oc=5",
    "date": "Wed, 09 Dec 2026"
   },
   {
    "category": "台风・灾害",
-   "title": "記録的大雨で陥没、国道364号の通行止め解除へ 12月16日午後1時から片側交互通行に 福井県坂井市丸岡町 - 福井新聞社",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FMWI2Y1dQSVNKYzkwRnNOTVJ0YlFqbGlLMmo4b2dpVURmQ0RJcEJkYzUzQ0",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FMWI2Y1dQSVNKYzkwRnNOTVJ0YlFqbGlLMmo4b2dpVURmQ0RJcEJkYzUzQ0pFSlFzWFdrbXJkQnZ0Q2t6b0VzejRjdUMwVklIMTd6Um9vclAybmYwdEE?oc=5",
-   "date": "Wed, 09 Dec 2026"
-  },
-  {
-   "category": "台风・灾害",
-   "title": "地震調査委員会 11月の震度5弱は熊本地震の一連の活動 注意を - NHKニュース",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zRlFzMW9fanVDckpNSndwSzZUZ2RDSlY1Z3EtTC1fenpnaWotTGpCMzBZST",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zRlFzMW9fanVDckpNSndwSzZUZ2RDSlY1Z3EtTC1fenpnaWotTGpCMzBZSTBVUUNqV1Z4UlkxMmdhNVY3Rk9DR2ZBak1zbUdZZUZ6VVZSQXFmSEZPMWY4?oc=5",
-   "date": "Wed, 09 Dec 2026"
-  },
-  {
-   "category": "台风・灾害",
-   "title": "佐賀産のノリ「近年になく黒々」 今季初入札、大雨の影響は見通せず [佐賀県] - 朝日新聞",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jT3VpQTNmdUd4N1BPQy1lc05wVzlJV2h6a1diTG5pd2pmWW9kRC1JRGNlbT",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jT3VpQTNmdUd4N1BPQy1lc05wVzlJV2h6a1diTG5pd2pmWW9kRC1JRGNlbTNSTTBGZWlZbWFpREFXVFhBd2g5TkNFbmo1MGg2ZkZCZVBUNWdJQk1rZ3Y3THhCM29yWkU?oc=5",
+   "title": "【警報級大雨のおそれ】気象庁の週間天気予報（12月10日〜12月16日） 13日〜14日頃で西日本中心に警報級大雨か…各地の天気はどうなる?今後の雨風シミュレーションも（BSS山陰放送） - Yahoo!ニュース",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBPSU1xZGR4M3hDTVZ2VXNjNnhzdHJZVlFTNjE0aGVWZXFuR2M1UG1iRnZOZT",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPSU1xZGR4M3hDTVZ2VXNjNnhzdHJZVlFTNjE0aGVWZXFuR2M1UG1iRnZOZTFPX0Z1X3A0N2pWYmJVaVNPSUx3TGszenBPTThCd1piMi11U1ZYVkowX3hfM3FLVWcyaEY5SHV3Sk80WVduZC1ZLWVrOHVTeFZ5YkE?oc=5",
    "date": "Wed, 09 Dec 2026"
   },
   {
@@ -17614,16 +17607,9 @@
   },
   {
    "category": "台风・灾害",
-   "title": "豪雨と台風義援金 千葉市が配分決定 対象世帯に書類郵送へ - 東京新聞",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE9yM0ZNV0VvWG1ucVl0VEg2NFdENUpIR0xLZXZXZEl5X2cxQ3hQZVdGY1dVT1",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9yM0ZNV0VvWG1ucVl0VEg2NFdENUpIR0xLZXZXZEl5X2cxQ3hQZVdGY1dVT1M3dThMM2JDTE51WnIwQkV5MXVoTUQtNUNaYmJYY2Nz?oc=5",
-   "date": "Wed, 09 Dec 2026"
-  },
-  {
-   "category": "台风・灾害",
-   "title": "石垣崩落や土壁のひび割れ…7月の地震による熊本城被害は約20億円 復旧工事の工程変更も（9） - KAB 熊本朝日放送",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Rd253VFNFQmQ4NnlwTC1jUEluMU9HbzhlZ0JnbXEtRVVaaG9mZkc4R2V3OT",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Rd253VFNFQmQ4NnlwTC1jUEluMU9HbzhlZ0JnbXEtRVVaaG9mZkc4R2V3OThMM0YxTk4zZXRKRXBhLTVsUHhmc0s1Yk9WdFVxZG9ibVA4dFJCeXVMQXlCVFF3?oc=5",
+   "title": "地震情報 - 気象庁",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPWkpMSW5DekxRTmwtQlVIRVVoNFVVbkw5U0FDUmlNZkZqMzJuRzR2RUJVVE",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWkpMSW5DekxRTmwtQlVIRVVoNFVVbkw5U0FDUmlNZkZqMzJuRzR2RUJVVEJxY2NwdHdIamg1eFo5Z3RRZ3Q3VG41d2UyQnhlYUhIazVHLUlZaTFIcG5ZRVhOUE1Gcm1zTnR6THhsc1dRNkFLZHBzbjRjWnpLaDZ4dWVXR3VOaXJFRkYzSC0zVzM?oc=5",
    "date": "Wed, 09 Dec 2026"
   },
   {
@@ -17635,38 +17621,66 @@
   },
   {
    "category": "台风・灾害",
-   "title": "令和８年熊本地震 労働災害は242件に 平成28年地震の６倍 熊本労働局 - 労働新聞社",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTFB3eWpnU0dRWU91SGFIaDMxbmFCMWk4ZUZuRi04T0hqM1R5bXhSLUpqbWEwZl",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB3eWpnU0dRWU91SGFIaDMxbmFCMWk4ZUZuRi04T0hqM1R5bXhSLUpqbWEwZlJJaFNkZHFTOVZWUlN2WmdZekp0LVJBOA?oc=5",
+   "title": "豪雨と台風義援金 千葉市が配分決定 対象世帯に書類郵送へ - 東京新聞",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE9yM0ZNV0VvWG1ucVl0VEg2NFdENUpIR0xLZXZXZEl5X2cxQ3hQZVdGY1dVT1",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9yM0ZNV0VvWG1ucVl0VEg2NFdENUpIR0xLZXZXZEl5X2cxQ3hQZVdGY1dVT1M3dThMM2JDTE51WnIwQkV5MXVoTUQtNUNaYmJYY2Nz?oc=5",
    "date": "Wed, 09 Dec 2026"
   },
   {
    "category": "台风・灾害",
-   "title": "九州新幹線、熊本地震で見せた復旧力 ロボが検査する総合車両基地 - 日本経済新聞",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE5pOVoyYnBTN2NEOXFoOEJZN1B2a3UzRTBzRkt2cUhSTzZqdkQ4bU5MZjRUSE",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pOVoyYnBTN2NEOXFoOEJZN1B2a3UzRTBzRkt2cUhSTzZqdkQ4bU5MZjRUSEtMTG1FeTBQTm15SzFISjlNZk5Ic0t0X19qVllXNHhjcGFIM2g2bzdIZFN1WFVveXR1XzAxVWozWA?oc=5",
+   "title": "地震調査委員会が11月の地震を評価 熊本の地震について小原委員長「引き続き地震に備えを」 - Yahoo!ニュース",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE02Qm54d28yblpSN2FQMmtwY2ZDajloQVNUTTc2M2pzekxlUmoyMUJQU3A4NF",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02Qm54d28yblpSN2FQMmtwY2ZDajloQVNUTTc2M2pzekxlUmoyMUJQU3A4NFB1OVZOSV83dE83LWdrM0dWcDExUXcxUnc3cWhfeDd0WU85N2xwSjQ2TkhBUG10OE1oTXZYRkFFSTJzd0hZOHc3cHFId0hCamRsX3c?oc=5",
    "date": "Wed, 09 Dec 2026"
   },
   {
    "category": "台风・灾害",
-   "title": "［大分県］大雨でセメント大量流出 日田・天瀬町 九電の復旧工事現場 - 西日本新聞me",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YLWttU0h2ZzBjdkxIeE5RSllCNDRYRm5hcFAxcnVKSHl1aG5FZEE4WS1ibW",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YLWttU0h2ZzBjdkxIeE5RSllCNDRYRm5hcFAxcnVKSHl1aG5FZEE4WS1ibWpLZE43OFVRbmlXMUhyNlFCY2VvVzM2Yl9FMEk4dndmRVV3?oc=5",
+   "title": "記録的大雨で陥没、国道364号の通行止め解除へ 12月16日午後1時から片側交互通行に 福井県坂井市丸岡町 - 福井新聞社",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FMWI2Y1dQSVNKYzkwRnNOTVJ0YlFqbGlLMmo4b2dpVURmQ0RJcEJkYzUzQ0",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FMWI2Y1dQSVNKYzkwRnNOTVJ0YlFqbGlLMmo4b2dpVURmQ0RJcEJkYzUzQ0pFSlFzWFdrbXJkQnZ0Q2t6b0VzejRjdUMwVklIMTd6Um9vclAybmYwdEE?oc=5",
    "date": "Wed, 09 Dec 2026"
   },
   {
    "category": "台风・灾害",
-   "title": "沖縄県で最大震度1の地震 沖縄県・宮古島市 - TBS NEWS DIG",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTFBzdjlBQm9yVHRHMlRBY09hNkdxZnJCUDRObElnLVVpbXBzVkZhdVlvQUFicm",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBzdjlBQm9yVHRHMlRBY09hNkdxZnJCUDRObElnLVVpbXBzVkZhdVlvQUFicmR1V1R3ckJyMWpMdUdNVnBxeUxBdHFMSUdnYXAyMXYxWEVIQQ?oc=5",
+   "title": "地球温暖化で雨量５～１５％増加 台風２５号、洪水対策強化が必要 - 山陽新聞",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE1Va05vLUROay1pamI0SGRNeXZ3VGNUSGw5aEtRSjlUSllZR3Y4NFdWV1pueT",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Va05vLUROay1pamI0SGRNeXZ3VGNUSGw5aEtRSjlUSllZR3Y4NFdWV1pueTNIbnBoNVY5eURnSEYyZFo4bHdkUkh0d0UxTEhNUk1uVUJyM1RTQlhwYXZLYVd5OU1MenNPRmsxaExPYw?oc=5",
    "date": "Wed, 09 Dec 2026"
   },
   {
    "category": "台风・灾害",
-   "title": "石川県で最大震度1の地震 石川県・穴水町 - TBS NEWS DIG",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE1jSEZfZTNlUmI5eEdPNXZLcFRud3ZHRlZqeGN0V042aW9QTEZNQkdvXzBSYT",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1jSEZfZTNlUmI5eEdPNXZLcFRud3ZHRlZqeGN0V042aW9QTEZNQkdvXzBSYTJBVVctYlhVVHRzOVRKSUZ3cWdrbjVnOGUtOE1PbWN2Wl9aTQ?oc=5",
+   "title": "【警報級大雨のおそれ】気象庁の週間天気予報（10⽇〜16⽇）西日本では13⽇から14⽇頃にかけて低気圧の発達の程度で「警報級の⼤⾬」の可能性...14日（月）にかけての雨風シミュレーション（RSK山陽放送） - Yahoo!ニュース",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5jd3c5Zm0xczRyd3F5LTFNMEp3NGhlSTJPWXN3cU1VRHZlVWR3djNFVzVRcm",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jd3c5Zm0xczRyd3F5LTFNMEp3NGhlSTJPWXN3cU1VRHZlVWR3djNFVzVRcmM0T1dwTnJocnN0LUV3QmNwcXo0MFlaZE90WDhJaV95VkFkVHM3STlkWUR3c0RzOGVIRVFjYXFoOXRocHFocFk3SjFEa3NZUzdKV00?oc=5",
    "date": "Wed, 09 Dec 2026"
+  },
+  {
+   "category": "台风・灾害",
+   "title": "佐賀産のノリ「近年になく黒々」 今季初入札、大雨の影響は見通せず [佐賀県] - 朝日新聞",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jT3VpQTNmdUd4N1BPQy1lc05wVzlJV2h6a1diTG5pd2pmWW9kRC1JRGNlbT",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jT3VpQTNmdUd4N1BPQy1lc05wVzlJV2h6a1diTG5pd2pmWW9kRC1JRGNlbTNSTTBGZWlZbWFpREFXVFhBd2g5TkNFbmo1MGg2ZkZCZVBUNWdJQk1rZ3Y3THhCM29yWkU?oc=5",
+   "date": "Wed, 09 Dec 2026"
+  },
+  {
+   "category": "台风・灾害",
+   "title": "石垣崩落や土壁のひび割れ…7月の地震による熊本城被害は約20億円 復旧工事の工程変更も（9） - KAB 熊本朝日放送",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Rd253VFNFQmQ4NnlwTC1jUEluMU9HbzhlZ0JnbXEtRVVaaG9mZkc4R2V3OT",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Rd253VFNFQmQ4NnlwTC1jUEluMU9HbzhlZ0JnbXEtRVVaaG9mZkc4R2V3OThMM0YxTk4zZXRKRXBhLTVsUHhmc0s1Yk9WdFVxZG9ibVA4dFJCeXVMQXlCVFF3?oc=5",
+   "date": "Wed, 09 Dec 2026"
+  },
+  {
+   "category": "台风・灾害",
+   "title": "深海魚やクジラの打ち上げは大地震の前兆？ 専門家に聞いた「地震の予兆」のうわさの真偽 - 読売新聞",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5DRHFuMUVEbWVaTV9QX0dha25zUWYtWVR2RGx4WU9pSDNWazRWaGJVMk51Qm",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5DRHFuMUVEbWVaTV9QX0dha25zUWYtWVR2RGx4WU9pSDNWazRWaGJVMk51Qm5LMHZ2UldGcVRhZ3ZLX0VxS2ZSSm9wUXJTSVZiWGJfbHdpeEstQ1ZPV1F4c2J3?oc=5",
+   "date": "Tue, 08 Dec 2026"
+  },
+  {
+   "category": "台风・灾害",
+   "title": "釜石市で約300軒停電 - 岩手日報",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBrdkxRVy1QRDd4d3NzNTIxOG9SSk1RT1NNQWN2R3NBa1FoejduXzBhUHRzdW",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBrdkxRVy1QRDd4d3NzNTIxOG9SSk1RT1NNQWN2R3NBa1FoejduXzBhUHRzdWFia2tCUTdzbks4RTV1QkxKaG5PUmc3eUZabEc3ZEpYQ3VaTjJRX20tV2lwcFV3?oc=5",
+   "date": "Thu, 10 Dec 2026"
   }
  ]
 }
