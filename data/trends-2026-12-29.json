@@ -1,0 +1,14 @@
+{
+ "date": "2026-12-28",
+ "brands": {
+  "Jackery": 26,
+  "EcoFlow": 13,
+  "Anker": 1384,
+  "Anker Solix": 0,
+  "Bluetti": 0
+ },
+ "categories": {
+  "ポータブル電源": 731,
+  "ポータブルバッテリー": 43
+ }
+}
